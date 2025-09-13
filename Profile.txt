@@ -3,3 +3,9 @@ Middle Name: Rayos
 Last Name: Polistico
 Age: 22 years old
 Birthdate: August 31, 2003
+Place of Birth: Sta. Cruz, Manila
+Religion: Iglesia Filipina Independiente
+Father's Name: Ramil C. Polistico
+Occupation: Barangay Councilor
+Mother's Name: Geneffer R. Polistico
+Occupation: Housewife
